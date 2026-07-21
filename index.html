@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="todo-div">
+      <!-- Add Task -->
+      <div class="todo-list">
+        <h1 class="todo-heading">Todo list</h1>
+        <form>
+          <input
+            type="text"
+            placeholder="Add task"
+            id="taskInput"
+            class="form-inp"
+          />
+          <button type="submit" class="form-btn" id="subBtn">Add Task</button>
+        </form>
+      </div>
+
+      <!-- Todo List -->
+      <div class="task-list">
+        <h2 class="task-heading">Task List</h2>
+
+        <!-- Filter Buttons -->
+        <div class="filter-buttons">
+          <button id="allBtn">All</button>
+          <button id="completedBtn">Completed</button>
+          <button id="pendingBtn">Pending</button>
+        </div>
+
+        <!-- Task Counter -->
+        <p id="taskCounter"></p>
+
+        <!-- Task List -->
+        <ul id="taskList"></ul>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>
